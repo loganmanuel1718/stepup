@@ -1,0 +1,29 @@
+name: Game compatibility report
+description: Tell us how a Windows game ran on your Mac.
+title: "[Game] "
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game and store
+      placeholder: Endless Sky 0.11.4, standalone Windows ZIP
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac chip and macOS version
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Wine version and graphics backend
+      description: Check Settings for Wine and Bottle settings for graphics.
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: How far did you get? Include any workarounds. Please remove personal paths, account details and sign-in codes from logs and screenshots.
+    validations:
+      required: true

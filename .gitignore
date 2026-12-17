@@ -1,0 +1,12 @@
+.build/
+.evidence/
+.swiftpm/
+.serena/
+.DS_Store
+dist/
+
+# Local investigation and test records
+/docs/Investigation.md
+/docs/Steam.md
+/docs/Windows-game.png
+Scripts/MSIFixture/target/
